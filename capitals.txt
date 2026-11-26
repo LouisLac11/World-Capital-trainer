@@ -1,45 +1,56 @@
+easy,Mexico,Mexico City/Ciudad de México
+easy,United States,Washington D.C./Washington/Washington DC
+easy,Canada,Ottawa
 easy,France,Paris
-easy,Mexico,Mexico City/Ciudad de Mexico
 easy,Spain,Madrid
 easy,Italy,Rome/Roma
 easy,Germany,Berlin
-easy,United Kingdom,London/Londres
-easy,United States,Washington/Washington DC/Washington D.C.
+easy,United Kingdom,London
 easy,Japan,Tokyo
 easy,China,Beijing/Pekin
-easy,Russia,Moscow/Moscu
-easy,Brazil,Brasilia
+easy,Brazil,Brasília
 easy,Argentina,Buenos Aires
 easy,Egypt,Cairo/El Cairo
+easy,Russia,Moscow/Moscú
+easy,Peru,Lima
+easy,Colombia,Bogotá
 easy,Portugal,Lisbon/Lisboa
 easy,Greece,Athens/Atenas
-medium,Canada,Ottawa
 medium,Australia,Canberra
 medium,Turkey,Ankara
-medium,Switzerland,Bern/Berne
-medium,India,New Delhi/Delhi
-medium,South Africa,Pretoria
-medium,New Zealand,Wellington
-medium,Colombia,Bogota
-medium,Peru,Lima
-medium,Chile,Santiago
+medium,Switzerland,Bern/Berne/Berna
 medium,Netherlands,Amsterdam
-medium,Sweden,Stockholm
-medium,Poland,Warsaw/Varsovia
 medium,Morocco,Rabat
+medium,South Korea,Seoul/Seúl
 medium,Thailand,Bangkok
-hard,Kazakhstan,Astana
-hard,Myanmar,Naypyidaw/Nay Pyi Taw
-hard,Nigeria,Abuja
-hard,Tanzania,Dodoma
+medium,Kenya,Nairobi
+medium,Chile,Santiago/Santiago de Chile
+medium,Venezuela,Caracas
+medium,Ecuador,Quito
+medium,Uruguay,Montevideo
+medium,Poland,Warsaw/Varsovia
+medium,Sweden,Stockholm/Estocolmo
+medium,Norway,Oslo
+medium,Vietnam,Hanoi
+medium,Nigeria,Abuja
+medium,New Zealand,Wellington
+medium,India,New Delhi/Nueva Delhi
+medium,Iceland,Reykjavík
 hard,Bolivia,Sucre/La Paz
-hard,Sri Lanka,Sri Jayawardenepura Kotte/Colombo
-hard,Vietnam,Hanoi/Ha Noi
+hard,Myanmar,Naypyidaw/Nay Pyi Taw/Naypyitaw
+hard,Kazakhstan,Astana
 hard,Mongolia,Ulaanbaatar/Ulan Bator
-hard,Ethiopia,Addis Ababa
-hard,Ecuador,Quito
-hard,Uzbekistan,Tashkent
-hard,Ivory Coast,Yamoussoukro
-hard,Azerbaijan,Baku
+hard,Bhutan,Thimphu
+hard,Burkina Faso,Ouagadougou/Uagadugú
+hard,Cameroon,Yaoundé
+hard,Paraguay,Asunción
+hard,Tanzania,Dodoma
+hard,Slovenia,Ljubljana/Liubliana
+hard,Kyrgyzstan,Bishkek
+hard,Georgia,Tbilisi
+hard,Namibia,Windhoek
 hard,Madagascar,Antananarivo
-hard,Suriname,Paramaribo
+hard,Papua New Guinea,Port Moresby
+hard,Brunei,Bandar Seri Begawan
+hard,Turkmenistan,Ashgabat
+hard,Ivory Coast,Yamoussoukro
