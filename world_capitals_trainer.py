@@ -9,10 +9,9 @@ the best score and the average score of each level.
 Topics used: calculations (percentages and averages), functions,
 conditionals, loops, structured data (lists and matrices), strings
 (normalization of answers), files (reading and writing) and libraries
-(os and random).
+(random).
 """
 
-import os
 import random
 
 CAPITALS_FILE = "capitals.txt"
@@ -68,14 +67,12 @@ def read_questions(file_name, level):
 
     Each line of the file has the format: level,country,capital1/capital2
     The result is a matrix (list of lists): [country, [valid capitals]].
-    If the file does not exist, an empty list is returned.
     Test case: read_questions("capitals.txt", "easy") returns 18 rows,
-    the first one is ["Mexico", ["Mexico City", "Ciudad de México"]].
+    the first one is ["Mexico", ["Mexico City", "Ciudad de Mexico"]].
+    Test case: read_questions("capitals.txt", "expert") returns [].
     """
     questions = []
-    if not os.path.exists(file_name):
-        return questions
-    file = open(file_name, "r", encoding="utf-8")
+    file = open(file_name, "r")
     for line in file:
         parts = line.strip().split(",")
         if len(parts) == 3 and parts[0] == level:
@@ -89,17 +86,19 @@ def read_history(file_name):
     """Read the history file and return it as a matrix.
 
     Each row is [level, score, total, percentage]. Lines with a wrong
-    format are ignored. If the file does not exist, [] is returned.
+    format are ignored. The file is created empty if it does not exist.
     Test case: a file with the line "easy,8,10,80.0" returns
     [["easy", 8, 10, 80.0]].
+    Test case: an empty file returns [].
     """
     history = []
-    if not os.path.exists(file_name):
-        return history
-    file = open(file_name, "r", encoding="utf-8")
+    file = open(file_name, "a")
+    file.close()
+    file = open(file_name, "r")
     for line in file:
         parts = line.strip().split(",")
-        if len(parts) == 4 and parts[0] in LEVELS:
+        if len(parts) == 4 and (parts[0] == "easy" or parts[0] == "medium"
+                                or parts[0] == "hard"):
             history.append([parts[0], int(parts[1]), int(parts[2]),
                             float(parts[3])])
     file.close()
@@ -160,7 +159,7 @@ def show_menu():
     print("4. Exit")
     while True:
         option = input("Choose an option (1-4): ").strip()
-        if option in ["1", "2", "3", "4"]:
+        if option == "1" or option == "2" or option == "3" or option == "4":
             return option
         print("Invalid option, please type a number from 1 to 4.")
 
@@ -233,7 +232,7 @@ def save_result(level, score, total):
     Test case: save_result("easy", 8, 10) adds the line "easy,8,10,80.0".
     """
     percentage = calculate_percentage(score, total)
-    file = open(HISTORY_FILE, "a", encoding="utf-8")
+    file = open(HISTORY_FILE, "a")
     file.write(level + "," + str(score) + "," + str(total) + ","
                + str(round(percentage, 1)) + "\n")
     file.close()
@@ -256,8 +255,8 @@ def show_level_history(level):
 def show_statistics():
     """Show a table with the games, best and average score of each level.
 
-    Test case: with the history rows easy 80.0 and easy 60.0 the easy
-    row shows 2 games, best 80.0% and average 70.0%.
+    Test case: with the history rows easy 80.0 and easy 60.0 it prints
+    "EASY: 2 games, best 80.0%, average 70.0%".
     """
     history = read_history(HISTORY_FILE)
     print()
@@ -265,12 +264,10 @@ def show_statistics():
     if len(history) == 0:
         print("No games have been played yet.")
         return
-    print("Level".ljust(10) + "Games".ljust(8) + "Best".ljust(10)
-          + "Average")
     for level in LEVELS:
         summary = summarize_level(history, level)
-        print(level.ljust(10) + str(summary[0]).ljust(8)
-              + (str(summary[1]) + "%").ljust(10) + str(summary[2]) + "%")
+        print(level.upper() + ": " + str(summary[0]) + " games, best "
+              + str(summary[1]) + "%, average " + str(summary[2]) + "%")
     print("Total games: " + str(len(history)))
 
 
@@ -309,10 +306,10 @@ def show_results(score, total):
 def play_game():
     """Play one complete game: level, questions, results and saving.
 
-    If there are no questions for the level (for example, the capitals
-    file is missing), an error is shown and the user returns to the menu.
-    Test case: if capitals.txt does not exist it prints an error message
-    and nothing is saved in the history.
+    If there are no questions for the level, an error is shown and the
+    user returns to the menu.
+    Test case: if capitals.txt has no lines for the level it prints an
+    error message and nothing is saved in the history.
     """
     level = choose_level()
     questions = read_questions(CAPITALS_FILE, level)
@@ -340,8 +337,7 @@ def main():
             show_instructions()
         else:
             print("Thanks for playing. Goodbye!")
-            break
+            return
 
 
-if __name__ == "__main__":
-    main()
+main()
