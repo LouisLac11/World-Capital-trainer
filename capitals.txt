@@ -1,4 +1,4 @@
-easy,Mexico,Mexico City/Ciudad de México
+easy,Mexico,Mexico City/Ciudad de Mexico
 easy,United States,Washington D.C./Washington/Washington DC
 easy,Canada,Ottawa
 easy,France,Paris
@@ -8,12 +8,12 @@ easy,Germany,Berlin
 easy,United Kingdom,London
 easy,Japan,Tokyo
 easy,China,Beijing/Pekin
-easy,Brazil,Brasília
+easy,Brazil,Brasilia
 easy,Argentina,Buenos Aires
 easy,Egypt,Cairo/El Cairo
-easy,Russia,Moscow/Moscú
+easy,Russia,Moscow/Moscu
 easy,Peru,Lima
-easy,Colombia,Bogotá
+easy,Colombia,Bogota
 easy,Portugal,Lisbon/Lisboa
 easy,Greece,Athens/Atenas
 medium,Australia,Canberra
@@ -21,7 +21,7 @@ medium,Turkey,Ankara
 medium,Switzerland,Bern/Berne/Berna
 medium,Netherlands,Amsterdam
 medium,Morocco,Rabat
-medium,South Korea,Seoul/Seúl
+medium,South Korea,Seoul/Seul
 medium,Thailand,Bangkok
 medium,Kenya,Nairobi
 medium,Chile,Santiago/Santiago de Chile
@@ -35,15 +35,15 @@ medium,Vietnam,Hanoi
 medium,Nigeria,Abuja
 medium,New Zealand,Wellington
 medium,India,New Delhi/Nueva Delhi
-medium,Iceland,Reykjavík
+medium,Iceland,Reykjavik
 hard,Bolivia,Sucre/La Paz
 hard,Myanmar,Naypyidaw/Nay Pyi Taw/Naypyitaw
 hard,Kazakhstan,Astana
 hard,Mongolia,Ulaanbaatar/Ulan Bator
 hard,Bhutan,Thimphu
-hard,Burkina Faso,Ouagadougou/Uagadugú
-hard,Cameroon,Yaoundé
-hard,Paraguay,Asunción
+hard,Burkina Faso,Ouagadougou/Uagadugu
+hard,Cameroon,Yaounde
+hard,Paraguay,Asuncion
 hard,Tanzania,Dodoma
 hard,Slovenia,Ljubljana/Liubliana
 hard,Kyrgyzstan,Bishkek
